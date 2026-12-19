@@ -30,3 +30,7 @@ If you want to have the screen in a different location/resultion you should be a
 `debug` You can set this to true and you can view the `tests/screenshot.png` that gets created in tests for reviewing if your values above line up with the screen capture
 
 `enableAutoDeconstruction` set this to true to auto destroy inventory after every game
+
+---
+
+[Buy me a beer](https://buymeacoffee.com/phyzical)
